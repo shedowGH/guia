@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Viagem Planejada</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='./css/style.css'>
+</head>
+<header class="cabecalho">
+        <div class="logo">
+            <span class="cor-vermelha">Via</span><span class="cor-azul">gem</span>
+        </div>
+
+        <div class="acoes">
+            <button class="btn">
+                <span>🌐</span> PT • R$
+            </button>
+            <button class="btn destaque">
+                <span>👤</span> Fazer login
+            </button>
+            <button class="btn">
+                <span>☰</span> Menu
+            </button>
+        </div>
+    </header>
+<body>
+   <div class="container">
+
+  <div class="card">
+    <img src="img/alter-do-chao-237-c.jpg" alt="Alter do Chão">
+    <div class="card-content">
+      <h3>Alter do Chão (PA)</h3>
+      <div class="price">R$ 250/dia</div>
+      <div class="desc">
+        Conhecido como o "Caribe brasileiro", tem praias de água doce e paisagens incríveis na Amazônia.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="img/bali.jpg" alt="Bali">
+    <div class="card-content">
+      <h3>Bali (Indonésia)</h3>
+      <div class="price">R$ 150/dia</div>
+      <div class="desc">
+        Ilha paradisíaca com templos, praias e natureza exuberante, ideal para quem quer luxo barato.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="img/ilha_do_mel_027_0.jpg" alt="Ilha do Mel">
+    <div class="card-content">
+      <h3>Ilha do Mel (PR)</h3>
+      <div class="price">R$ 300/dia</div>
+      <div class="desc">
+        Destino tranquilo com praias preservadas e contato direto com a natureza no litoral do Paraná.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="img/reflection-salar-de-uyuni-bolivia.jpg" alt="Salar de Uyuni">
+    <div class="card-content">
+      <h3>Salar de Uyuni (Bolívia)</h3>
+      <div class="price">R$ 100/dia</div>
+      <div class="desc">
+        O maior deserto de sal do mundo, com paisagens únicas e reflexos impressionantes.
+      </div>
+    </div>
+  </div>
+
+</div>
+    </div>
+    <h1>Planejamento de Viagem</h1>
+    <input type="text" id="evento" placeholder="Digite um o lugar">
+    <input type="number" id="num" placeholder="Digite a Quantidade de pessoas">
+    <input type="number" id="valo" placeholder="Digite o Valor">
+    <button class="btn-add" onclick="adicionar()">Adicionar</button>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Gastos</th>
+                <th>Quantidade</th>
+                <th>Valor</th>
+                <th>Remover</th> 
+            </tr>
+        </thead>
+        <tbody id="tabela"></tbody>
+        
+        <tfoot>
+            <tr id="totais"></tr>
+        </tfoot>
+    </table>
+    
+    <script src='./js/script.js'></script>
+</body>
+
+</html>
